@@ -1,30 +1,17 @@
 <script setup>
-    const StudentName = "Riya Diya Hiya"
-    const Roll = 2344
-    function AssignmentDate(){
-      return "10th December, 2023"
-    }
-    //CREATE OBJECT
-    const student = {
-      fname: "Riya",
-      mname: "Diya",
-      lname: "Hiya",
-      getFullName(){
-        return this.fname + " " + this.mname + " " + this.lname 
-    }
-  }
+  const image = "https://plus.unsplash.com/premium_photo-1680667682187-52fd5e203efb?q=80&w=1332&auto"
+  const title = "Dark Night Theme"
+  const link = "https://unsplash.com/photos/a-view-of-a-city-skyline-at-dusk-DEKef3v8KJA"
 </script>
 
 <template>
-  <h1>Student Name: {{ StudentName }}</h1>
-  <h2>Student Roll: {{ Roll }}</h2>
-  <h3>Assignment Submission Date: {{ AssignmentDate() }}</h3>
-
-  <h4>First Name is : {{student.fname}}</h4>
-  <h4>Middle Name is : {{student.mname}}</h4>
-  <h4>Last Name is : {{student.lname}}</h4>
-  <h4>Full Name is : {{student.getFullName()}}</h4>
+  <img :src="image">
+  <h3>{{title}}</h3>
+  <a :href="link">Click to View City Skyline Image</a>
 </template>
 
 <style scoped>
+  img{
+    width:400px;
+  }
 </style>
