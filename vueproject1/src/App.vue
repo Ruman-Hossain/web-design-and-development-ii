@@ -1,6 +1,4 @@
-<script>
-export default{
-  setup(){
+<script setup>
     const StudentName = "Riya Diya Hiya"
     const Roll = 2344
     function AssignmentDate(){
@@ -13,13 +11,8 @@ export default{
       lname: "Hiya",
       getFullName(){
         return this.fname + " " + this.mname + " " + this.lname 
-      }
-    }
-    return{
-      StudentName, Roll, AssignmentDate, student
     }
   }
-}
 </script>
 
 <template>
